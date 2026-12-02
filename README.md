@@ -20,7 +20,7 @@ I tested whether the month a track is released relates to how popular it is on S
 ## 2. Find the data
 
 - **Dataset:** `spotify_data_clean.csv`, 8,582 tracks with release date, track popularity (0 to 100), artist popularity and followers, genres and album details.
-- **Source:** (add the Kaggle dataset name, author and link here)
+- **Source:** (https://www.kaggle.com/datasets/wardabilal/spotify-global-music-dataset-20092025?resource=download)
 - **Not available:** stream counts. Track popularity is Spotify's score, based mostly on recent plays, so it measures current popularity, not first-month streams.
 
 ## 3. Clean and prepare
